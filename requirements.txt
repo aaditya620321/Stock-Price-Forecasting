@@ -1,0 +1,16 @@
+# Core data analysis
+pandas
+numpy
+
+# Visualization
+matplotlib
+seaborn
+plotly
+
+# Time-series forecasting and machine learning
+statsmodels
+scikit-learn
+yfinance
+
+# Interactive dashboard
+streamlit
